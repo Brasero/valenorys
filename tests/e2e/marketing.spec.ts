@@ -28,6 +28,11 @@ test('les deux pages rendent le contenu côté serveur et se réorganisent', asy
 
 test('les onglets et le menu mobile se pilotent au clavier', async ({ page }) => {
   await page.goto('/')
+  // Radix makes the SSR tablist tabbable after its focus handlers are mounted.
+  await expect(page.getByRole('tablist', { name: 'Explorer les concepts' })).toHaveAttribute(
+    'tabindex',
+    '0'
+  )
   const app = page.getByRole('tab', { name: 'Application', exact: true })
   await app.focus()
   await page.keyboard.press('Home')
