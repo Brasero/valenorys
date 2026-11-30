@@ -1,0 +1,25 @@
+{
+  "extends": "@adonisjs/tsconfig/tsconfig.app.json",
+  "compilerOptions": {
+    "rootDir": "./",
+    "jsx": "react",
+    "outDir": "./build",
+    "paths": {
+      "~/*": ["./inertia/*"]
+    }
+  },
+  "references": [
+    {
+      "path": "./tsconfig.inertia.json"
+    }
+  ],
+  "exclude": [
+    "inertia/**",
+    "node_modules/**",
+    "build/**",
+    "bower_components/**",
+    "jspm_packages/**",
+    "tests/e2e/**",
+    "playwright.config.ts"
+  ]
+}

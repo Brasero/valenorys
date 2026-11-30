@@ -1,0 +1,16 @@
+{
+  "outil": "image_gen, outil intégré",
+  "date": "2026-11-30",
+  "mode": "génération originale",
+  "usage": "Concepts fictifs de maquettes ; aucune référence client implicite",
+  "visuels": [
+    {
+      "fichier": "ceramique.png",
+      "prompt": "Use case: product-mockup. Create one exceptional editorial product photograph for a fictional artisan ceramics website concept used in a French creative digital agency portfolio. Wide landscape image, about 3:2. A large sculptural unglazed terracotta vase with one simple curved handle and rounded belly, one low chalk-white ceramic bowl in foreground, and a folded off-white linen cloth on a warm limestone plinth. Deep rust clay wall behind, hard late-afternoon light from upper left and sophisticated long architectural shadow. Close, tactile, palpable grain and ceramic imperfections, expensive independent design journal art direction, calm but striking composition. Palette only warm cream, rust terracotta, charcoal shadow and muted sand. Vase offset to right, with interesting shadow on the left. No text, no letters, no website, no devices, no logos, no watermark, no artificial shine, no extra decorative plants. High photographic realism; crafted contemporary still life rather than generic stock photo."
+    },
+    {
+      "fichier": "architecture.png",
+      "prompt": "Use case: photorealistic-natural. One wide landscape architectural editorial photograph for a fictional independent architecture practice website concept. A striking contemporary living room with a single sculptural curved cream plaster wall and a very large circular opening framing a rust terracotta courtyard wall. Warm limestone floor, one low walnut chair with cream upholstery at the lower right, sunlight raking diagonally from upper left. Beautiful rich shadows, subtle plaster texture, quiet yet bold Architectural Digest photography, shot on a medium-format 35mm lens, composition disciplined, not a sterile empty CGI room. Palette cream, graphite shadow, clay terracotta and walnut. No people, no text, no letters, no logos, no website screenshot, no watermarks. Entire scene should feel designed with excellent real material detail."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "extends": "@adonisjs/tsconfig/tsconfig.client.json",
+  "compilerOptions": {
+    "rootDir": "../..",
+    "lib": ["ESNext", "DOM", "DOM.Iterable"],
+    "types": ["node"],
+    "module": "ESNext"
+  },
+  "include": ["./**/*.ts", "../../playwright.config.ts"]
+}

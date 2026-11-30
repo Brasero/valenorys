@@ -1,0 +1,57 @@
+/* Foundations shared by shadcn primitives and Valenorys compositions. */
+@custom-variant dark (&:is(.dark *));
+:root {
+  --background: #fffefc;
+  --foreground: #292723;
+  --card: #fffefc;
+  --card-foreground: #292723;
+  --popover: #fffefc;
+  --popover-foreground: #292723;
+  --primary: #98482c;
+  --primary-hover: #7d3822;
+  --primary-foreground: #fffefc;
+  --secondary: #f3efe6;
+  --secondary-foreground: #292723;
+  --muted: #f7f5f1;
+  --muted-foreground: #655b52;
+  --accent: #f3efe6;
+  --accent-foreground: #292723;
+  --destructive: #9a342d;
+  --border: #ded8d0;
+  --input: #807469;
+  --ring: #98482c;
+  --brand-clay: #e6d5c6;
+  --brand-decorative: #b96743;
+  --radius: 0.75rem;
+  --font-body: 'Inter', sans-serif;
+  --font-display: 'Manrope', sans-serif;
+  --container-width: 78rem;
+  --motion-fast: 180ms;
+  --motion-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --font-sans: var(--font-body);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}

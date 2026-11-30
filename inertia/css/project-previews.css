@@ -1,0 +1,1221 @@
+/* Illustrative concepts: no customer records, no functional controls inside role=img. */
+.screen {
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+  background: var(--background);
+  color: var(--foreground);
+  text-align: left;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  box-shadow: 0 7px 20px #2927230b;
+}
+.windowbar {
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: var(--background);
+  border-bottom: 1px solid var(--border);
+  padding: 0 13px;
+  font-size: 7px;
+}
+.traffic {
+  display: flex;
+  gap: 4px;
+}
+.traffic i {
+  width: 5px;
+  height: 5px;
+  border: 1px solid var(--foreground);
+  border-radius: 50%;
+}
+.screen-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 13px 17px;
+  font-size: 7px;
+}
+.screen-nav strong {
+  font: 800 15px/1.3 var(--font-display);
+  letter-spacing: -0.04em;
+}
+.web-title {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 8px 17px 15px;
+}
+.web-title h3 {
+  font-size: 30px;
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+}
+.web-title h3 span,
+.shop-content h3 span {
+  color: var(--primary);
+}
+.web-title p {
+  font-size: 8px;
+  line-height: 1.5;
+}
+.web-photo {
+  display: block;
+  width: calc(100% - 34px);
+  margin: 0 17px;
+  height: 133px;
+  object-fit: cover;
+  object-position: 50% 57%;
+}
+.screen-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  font-size: 6px;
+  padding: 12px 17px;
+}
+.screen-bottom > span:last-child {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.screen-bottom svg {
+  width: 10px;
+  height: 10px;
+}
+.shop-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 9px 23px 0;
+  min-height: 270px;
+}
+.shop-content > div {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+}
+.shop-content h3 {
+  font-size: 30px;
+  line-height: 1.08;
+}
+.shop-content p {
+  font-size: 9px;
+  line-height: 1.5;
+  margin-top: 17px;
+}
+.shop-content img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+}
+.fake-button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--primary);
+  color: var(--primary-foreground);
+  padding: 8px 10px;
+  font-size: 7px;
+  margin-top: 20px;
+}
+.fake-button svg {
+  width: 10px;
+  height: 10px;
+}
+.app-shell {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  height: calc(100% - 24px);
+}
+.app-sidebar {
+  padding: 18px 11px;
+  background: var(--foreground);
+  color: var(--background);
+  font-size: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  position: relative;
+}
+.app-sidebar > strong {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font: 800 19px/1.3 var(--font-display);
+  margin-bottom: 14px;
+}
+.app-sidebar .alliance-mark {
+  width: 25px;
+  height: 25px;
+}
+.app-sidebar .alliance-mark path:last-child {
+  fill: var(--brand-clay);
+}
+.app-sidebar > span {
+  padding: 8px 7px;
+}
+.app-sidebar > span.active {
+  background: var(--secondary);
+  color: var(--foreground);
+  border-radius: 3px;
+}
+.app-sidebar > small {
+  position: absolute;
+  bottom: 15px;
+  left: 17px;
+  right: 12px;
+  font-size: 7px;
+}
+.app-main {
+  padding: 17px;
+  overflow: hidden;
+}
+.app-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 7px;
+}
+.app-top > span:last-child {
+  background: var(--secondary);
+  border: 1px solid var(--input);
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+.app-main > h3 {
+  font-size: 26px;
+  line-height: 1.1;
+  margin-top: 20px;
+}
+.app-main > h3 span {
+  color: var(--primary);
+}
+.app-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 7px;
+  margin-top: 20px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--border);
+}
+.app-actions > span:last-child {
+  padding: 5px 7px;
+  background: var(--primary);
+  color: var(--primary-foreground);
+  border-radius: 3px;
+}
+.kanban {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 12px;
+}
+.kanban h4 {
+  font-size: 8px;
+  letter-spacing: 0;
+  margin-bottom: 7px;
+}
+.kanban article {
+  background: var(--background);
+  border: 1px solid var(--border);
+  padding: 9px 7px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.kanban small {
+  font-size: 5px;
+  color: var(--primary);
+  font-weight: 700;
+}
+.kanban article > strong {
+  font-size: 8px;
+  line-height: 1.35;
+}
+.kanban article > span {
+  font-size: 6px;
+  line-height: 1.4;
+  color: var(--muted-foreground);
+}
+.app-caption {
+  font-size: 6px;
+  margin-top: 12px;
+  line-height: 1.5;
+  color: var(--muted-foreground);
+}
+.digital-stage {
+  display: block;
+  margin-top: 44px;
+  border: 1px solid var(--border);
+  border-top: 2px solid var(--primary);
+  background: var(--muted);
+  border-radius: 17px;
+  padding: 18px 20px 13px;
+  text-align: left;
+  box-shadow: 0 15px 45px #29272308;
+}
+.stage-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding-bottom: 15px;
+}
+.stage-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.stage-title .alliance-mark {
+  width: 26px;
+  height: 26px;
+}
+.stage-signature {
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--muted-foreground);
+  margin-left: 7px;
+  padding-left: 13px;
+  border-left: 1px solid var(--input);
+}
+.demo-tabs {
+  gap: 4px;
+  height: auto !important;
+  border: 1px solid var(--border);
+  padding: 4px;
+  background: var(--background);
+  border-radius: 9px;
+}
+.demo-tabs > [data-slot='tabs-trigger'] {
+  min-height: 38px;
+  height: auto;
+  padding: 8px 14px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: var(--background);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted-foreground);
+}
+.demo-tabs > [data-slot='tabs-trigger'][data-state='active'] {
+  background: var(--primary);
+  color: var(--primary-foreground);
+  border-color: var(--primary);
+  font-weight: 700;
+}
+.demo-tabs > [data-slot='tabs-trigger']:hover {
+  background: var(--secondary);
+  color: var(--foreground);
+}
+.demo-tabs > [data-slot='tabs-trigger'][data-state='active']:hover {
+  background: var(--foreground);
+  color: var(--background);
+  border-color: var(--foreground);
+}
+.stage-inner {
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  overflow: hidden;
+}
+.demo-panel {
+  height: 440px;
+  border-radius: 10px;
+  margin: 0;
+}
+.demo-panel[hidden] {
+  display: none;
+}
+.demo-panel:focus-visible {
+  outline: 3px solid var(--ring);
+  outline-offset: -4px;
+}
+.digital-stage .screen {
+  box-shadow: none;
+  border: 0;
+  border-radius: 10px;
+}
+.digital-stage .windowbar {
+  height: 27px;
+  padding-inline: 20px;
+  font-size: 9px;
+}
+.digital-stage .traffic i {
+  width: 6px;
+  height: 6px;
+}
+.digital-stage .app-shell {
+  grid-template-columns: 165px 1fr;
+}
+.digital-stage .app-sidebar {
+  background: var(--muted);
+  color: var(--foreground);
+  padding: 20px 14px;
+  font-size: 11px;
+  gap: 6px;
+  border-right: 1px solid var(--border);
+}
+.digital-stage .app-sidebar > strong {
+  font-size: 22px;
+  margin-bottom: 17px;
+  gap: 6px;
+}
+.digital-stage .app-sidebar .alliance-mark {
+  width: 28px;
+  height: 28px;
+}
+.digital-stage .app-sidebar .alliance-mark path:last-child {
+  fill: var(--primary);
+}
+.digital-stage .app-sidebar > span {
+  padding: 10px 12px;
+  border-radius: 5px;
+}
+.digital-stage .app-sidebar > small {
+  font-size: 9px;
+  left: 26px;
+  bottom: 20px;
+  right: 14px;
+}
+.digital-stage .app-main {
+  padding: 19px 27px;
+}
+.digital-stage .app-top {
+  font-size: 10px;
+  color: var(--muted-foreground);
+}
+.digital-stage .app-top > span:last-child {
+  width: 28px;
+  height: 28px;
+}
+.digital-stage .app-main > h3 {
+  font-size: 29px;
+  line-height: 1.15;
+  margin-top: 14px;
+}
+.digital-stage .app-actions {
+  font-size: 10px;
+  margin-top: 16px;
+  padding-bottom: 12px;
+}
+.digital-stage .app-actions > span:last-child {
+  padding: 7px 10px;
+  border-radius: 5px;
+}
+.digital-stage .kanban {
+  gap: 14px;
+  margin-top: 15px;
+}
+.digital-stage .kanban h4 {
+  font-size: 10px;
+  margin-bottom: 8px;
+}
+.digital-stage .kanban article {
+  padding: 13px 12px;
+  gap: 7px;
+  border-radius: 6px;
+}
+.digital-stage .kanban small {
+  font-size: 8px;
+}
+.digital-stage .kanban article > strong {
+  font-size: 12px;
+}
+.digital-stage .kanban article > span {
+  font-size: 9px;
+}
+.digital-stage .app-caption {
+  font-size: 9px;
+  margin-top: 22px;
+  border-top: 1px solid var(--border);
+  padding-top: 12px;
+}
+.stage-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  font-size: 10px;
+  color: var(--muted-foreground);
+  padding-top: 12px;
+}
+.digital-stage .screen-nav {
+  padding: 19px 35px;
+  font-size: 11px;
+}
+.digital-stage .screen-nav > strong {
+  font-size: 22px;
+}
+.digital-stage .web-title {
+  padding: 9px 35px 20px;
+}
+.digital-stage .web-title h3 {
+  font-size: 42px;
+}
+.digital-stage .web-title p {
+  font-size: 12px;
+  max-width: 240px;
+}
+.digital-stage .web-photo {
+  height: 190px;
+  width: calc(100% - 70px);
+  margin-inline: 35px;
+  object-position: 50% 62%;
+}
+.digital-stage .screen-bottom {
+  padding: 13px 35px;
+  font-size: 9px;
+}
+.digital-stage .shop-content {
+  padding: 10px 35px 0;
+  grid-template-columns: 0.8fr 1.2fr;
+  min-height: 286px;
+  gap: 35px;
+}
+.digital-stage .shop-content h3 {
+  font-size: 40px;
+  line-height: 1.05;
+}
+.digital-stage .shop-content p {
+  font-size: 11px;
+  margin-top: 17px;
+}
+.digital-stage .shop-content img {
+  height: 286px;
+  object-position: 50% 55%;
+}
+.digital-stage .fake-button {
+  font-size: 10px;
+  padding: 10px 14px;
+  border-radius: 5px;
+  margin-top: 18px;
+}
+.concept-enter[data-state='active'] > .screen {
+  animation: concept-arrive var(--motion-fast) var(--motion-ease);
+}
+@keyframes concept-arrive {
+  from {
+    transform: translateY(4px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+.deal-visual > .screen {
+  height: 340px;
+}
+.deal-visual .web-photo {
+  height: 150px;
+}
+.deal-visual .web-title h3 {
+  font-size: 31px;
+}
+.deal-visual .screen-nav strong {
+  font-size: 16px;
+}
+@media (max-width: 1150px) {
+  .stage-signature {
+    display: none;
+  }
+  .digital-stage .app-shell {
+    grid-template-columns: 145px 1fr;
+  }
+  .digital-stage .app-main {
+    padding-inline: 22px;
+  }
+  .digital-stage .app-main > h3 {
+    font-size: 27px;
+  }
+  .digital-stage .kanban {
+    gap: 11px;
+  }
+  .digital-stage .kanban article {
+    padding: 12px 10px;
+  }
+  .digital-stage .kanban article > strong {
+    font-size: 11px;
+  }
+  .digital-stage .app-caption {
+    font-size: 8px;
+  }
+  .proof-frame .screen-nav > span,
+  .deal-visual .screen-nav > span {
+    display: none;
+  }
+  .proof-frame .web-title h3 {
+    font-size: 28px;
+  }
+  .proof-frame .web-title p {
+    font-size: 7px;
+  }
+  .proof-frame .web-photo {
+    height: 130px;
+  }
+  .proof-frame .app-shell {
+    grid-template-columns: 77px 1fr;
+  }
+  .proof-frame .app-sidebar {
+    font-size: 7px;
+    padding-inline: 7px;
+  }
+  .proof-frame .app-main {
+    padding: 12px;
+  }
+  .proof-frame .app-main > h3 {
+    font-size: 21px;
+  }
+  .proof-frame .kanban {
+    gap: 5px;
+  }
+  .proof-frame .kanban article {
+    padding: 6px 4px;
+  }
+  .proof-frame .kanban article > strong {
+    font-size: 6px;
+  }
+  .proof-frame .kanban article > span {
+    font-size: 5px;
+  }
+  .proof-frame .kanban small {
+    font-size: 4px;
+  }
+  .proof-frame .app-actions {
+    font-size: 6px;
+  }
+  .proof-frame .app-caption {
+    font-size: 5px;
+  }
+  .deal-visual > .screen {
+    height: 320px;
+  }
+  .deal-visual .web-photo {
+    height: 139px;
+  }
+  .deal-visual .web-title h3 {
+    font-size: 28px;
+  }
+  .deal-visual .web-title p {
+    font-size: 7px;
+  }
+  .deal-visual .screen-bottom {
+    font-size: 5px;
+  }
+}
+@media (max-width: 900px) {
+  .stage-title {
+    font-size: 11px;
+  }
+  .demo-tabs > [data-slot='tabs-trigger'] {
+    font-size: 11px;
+    padding-inline: 10px;
+  }
+  .digital-stage {
+    padding: 16px;
+  }
+  .demo-panel {
+    height: 460px;
+  }
+  .digital-stage .app-shell {
+    grid-template-columns: 120px 1fr;
+  }
+  .digital-stage .app-sidebar {
+    font-size: 9px;
+    padding-inline: 11px;
+  }
+  .digital-stage .app-sidebar > strong {
+    font-size: 20px;
+  }
+  .digital-stage .app-sidebar > small {
+    font-size: 7px;
+    left: 20px;
+  }
+  .digital-stage .app-main {
+    padding: 18px;
+  }
+  .digital-stage .app-main > h3 {
+    font-size: 25px;
+  }
+  .digital-stage .kanban article > strong {
+    font-size: 10px;
+  }
+  .digital-stage .kanban small {
+    font-size: 6px;
+  }
+  .digital-stage .kanban article > span {
+    font-size: 8px;
+  }
+  .digital-stage .app-actions {
+    font-size: 9px;
+  }
+  .digital-stage .kanban h4 {
+    font-size: 9px;
+  }
+  .digital-stage .app-caption {
+    font-size: 7px;
+  }
+  .digital-stage .screen-nav {
+    padding-inline: 26px;
+  }
+  .digital-stage .screen-nav > span {
+    font-size: 9px;
+  }
+  .digital-stage .web-title {
+    padding-inline: 26px;
+  }
+  .digital-stage .web-photo {
+    width: calc(100% - 52px);
+    margin-inline: 26px;
+  }
+  .digital-stage .web-title h3 {
+    font-size: 36px;
+  }
+  .digital-stage .web-title p {
+    font-size: 10px;
+  }
+  .digital-stage .shop-content {
+    padding-inline: 26px;
+    gap: 25px;
+  }
+  .digital-stage .shop-content h3 {
+    font-size: 34px;
+  }
+  .digital-stage .shop-content p {
+    font-size: 10px;
+  }
+  .digital-stage .fake-button {
+    font-size: 9px;
+  }
+  .proof-frame .web-photo {
+    height: 115px;
+  }
+  .proof-frame .screen-nav strong {
+    font-size: 13px;
+  }
+  .proof-frame .web-title h3 {
+    font-size: 25px;
+  }
+  .proof-frame .web-title p {
+    font-size: 6px;
+  }
+  .proof-frame .app-shell {
+    grid-template-columns: 62px 1fr;
+  }
+  .proof-frame .app-main {
+    padding: 9px;
+  }
+  .proof-frame .app-main > h3 {
+    font-size: 18px;
+  }
+  .proof-frame .app-sidebar {
+    font-size: 5px;
+    padding-inline: 5px;
+  }
+  .proof-frame .app-sidebar > strong {
+    font-size: 15px;
+    gap: 2px;
+  }
+  .proof-frame .app-sidebar .alliance-mark {
+    width: 19px;
+    height: 19px;
+  }
+  .proof-frame .app-sidebar > span {
+    padding-inline: 5px;
+  }
+  .proof-frame .app-sidebar > small {
+    font-size: 4px;
+    left: 10px;
+  }
+  .proof-frame .app-actions,
+  .proof-frame .app-top {
+    font-size: 5px;
+  }
+  .proof-frame .kanban h4 {
+    font-size: 5px;
+  }
+  .proof-frame .kanban article > strong {
+    font-size: 5px;
+  }
+  .proof-frame .kanban small {
+    font-size: 3px;
+  }
+  .proof-frame .kanban article > span,
+  .proof-frame .app-caption {
+    font-size: 4px;
+  }
+  .deal-visual > .screen {
+    height: 294px;
+  }
+  .deal-visual .web-title h3 {
+    font-size: 25px;
+  }
+  .deal-visual .web-title p {
+    font-size: 6px;
+  }
+  .deal-visual .web-photo {
+    height: 120px;
+    width: calc(100% - 26px);
+    margin-inline: 13px;
+  }
+  .deal-visual .screen-nav {
+    padding-inline: 13px;
+  }
+  .deal-visual .screen-nav strong {
+    font-size: 13px;
+  }
+  .deal-visual .web-title {
+    padding-inline: 13px;
+  }
+  .deal-visual .screen-bottom {
+    font-size: 4px;
+    padding-inline: 13px;
+  }
+}
+@media (max-width: 650px) {
+  .digital-stage {
+    margin-top: 31px;
+    padding: 12px;
+    border-radius: 12px;
+  }
+  .stage-top {
+    display: block;
+    padding-bottom: 12px;
+  }
+  .stage-title {
+    font-size: 11px;
+    gap: 7px;
+    margin-bottom: 12px;
+  }
+  .stage-title .alliance-mark {
+    width: 21px;
+    height: 21px;
+  }
+  .demo-tabs {
+    width: 100%;
+    gap: 3px;
+    border-radius: 7px;
+    padding: 3px;
+  }
+  .demo-tabs > [data-slot='tabs-trigger'] {
+    font-size: 11px;
+    min-height: 40px;
+    padding: 8px;
+    flex: 1;
+  }
+  .stage-inner {
+    border-radius: 8px;
+  }
+  .demo-panel {
+    height: 306px;
+  }
+  .digital-stage .screen {
+    border-radius: 8px;
+  }
+  .digital-stage .windowbar {
+    height: 20px;
+    font-size: 5px;
+    padding-inline: 9px;
+  }
+  .digital-stage .traffic i {
+    width: 4px;
+    height: 4px;
+  }
+  .digital-stage .demo-panel-app {
+    height: auto;
+    min-height: 0;
+  }
+  .digital-stage .screen-app {
+    height: auto;
+    min-height: 0;
+  }
+  .digital-stage .app-shell {
+    display: block;
+    height: auto;
+  }
+  .digital-stage .app-sidebar {
+    display: none;
+  }
+  .digital-stage .app-main {
+    padding: 16px;
+    overflow: visible;
+  }
+  .digital-stage .app-top {
+    font-size: 9px;
+    line-height: 1.4;
+    gap: 15px;
+  }
+  .digital-stage .app-top > span:last-child {
+    width: 23px;
+    height: 23px;
+    font-size: 8px;
+  }
+  .digital-stage .app-main > h3 {
+    font-size: 23px;
+    line-height: 1.12;
+    margin-top: 17px;
+  }
+  .digital-stage .app-actions {
+    font-size: 8px;
+    line-height: 1.5;
+    margin-top: 20px;
+    padding-bottom: 12px;
+    gap: 10px;
+  }
+  .digital-stage .app-actions > span:last-child {
+    font-size: 8px;
+    padding: 6px 8px;
+  }
+  .digital-stage .kanban {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-top: 16px;
+  }
+  .digital-stage .kanban > div {
+    display: grid;
+    grid-template-columns: 62px 1fr;
+    align-items: start;
+    gap: 9px;
+  }
+  .digital-stage .kanban h4 {
+    font-size: 9px;
+    line-height: 1.5;
+    margin: 0;
+    padding-top: 12px;
+  }
+  .digital-stage .kanban article {
+    padding: 11px 10px;
+    gap: 4px;
+    border-radius: 6px;
+  }
+  .digital-stage .kanban small {
+    font-size: 7px;
+    line-height: 1.4;
+    letter-spacing: 0.03em;
+  }
+  .digital-stage .kanban article > strong {
+    font-size: 11px;
+    line-height: 1.4;
+  }
+  .digital-stage .kanban article > span {
+    font-size: 9px;
+    line-height: 1.5;
+  }
+  .digital-stage .app-caption {
+    font-size: 8px;
+    line-height: 1.6;
+    margin-top: 17px;
+    padding-top: 13px;
+  }
+  .stage-caption {
+    font-size: 8px;
+    gap: 12px;
+    padding-top: 11px;
+    line-height: 1.5;
+  }
+  .stage-caption > span:last-child {
+    display: none;
+  }
+  .digital-stage .screen-nav {
+    padding: 13px;
+  }
+  .digital-stage .screen-nav > strong {
+    font-size: 14px;
+  }
+  .digital-stage .screen-nav > span {
+    display: none;
+  }
+  .digital-stage .web-title {
+    padding: 7px 13px 15px;
+  }
+  .digital-stage .web-title h3 {
+    font-size: 28px;
+    line-height: 1.04;
+  }
+  .digital-stage .web-title p {
+    font-size: 6px;
+    max-width: 95px;
+    line-height: 1.5;
+  }
+  .digital-stage .web-photo {
+    width: calc(100% - 26px);
+    margin-inline: 13px;
+    height: 133px;
+  }
+  .digital-stage .screen-bottom {
+    font-size: 5px;
+    padding: 11px 13px;
+    gap: 9px;
+  }
+  .digital-stage .shop-content {
+    padding: 9px 13px 0;
+    gap: 10px;
+    min-height: 205px;
+    grid-template-columns: 0.85fr 1.15fr;
+  }
+  .digital-stage .shop-content h3 {
+    font-size: 21px;
+    line-height: 1.08;
+  }
+  .digital-stage .shop-content p {
+    font-size: 6px;
+    line-height: 1.5;
+    margin-top: 13px;
+  }
+  .digital-stage .shop-content img {
+    height: 205px;
+  }
+  .digital-stage .fake-button {
+    font-size: 5px;
+    gap: 6px;
+    padding: 7px;
+    border-radius: 3px;
+    margin-top: 15px;
+  }
+  .digital-stage .fake-button svg {
+    width: 8px;
+    height: 8px;
+  }
+  .proof-frame .web-title h3 {
+    font-size: 27px;
+  }
+  .proof-frame .web-title p {
+    font-size: 6px;
+  }
+  .proof-frame .web-photo {
+    height: 125px;
+    width: calc(100% - 28px);
+    margin-inline: 14px;
+  }
+  .proof-frame .screen-nav {
+    padding: 12px 14px;
+  }
+  .proof-frame .screen-nav strong {
+    font-size: 14px;
+  }
+  .proof-frame .web-title {
+    padding: 7px 14px 15px;
+  }
+  .proof-frame .screen-bottom {
+    font-size: 5px;
+    padding-inline: 14px;
+  }
+  .proof-frame .app-shell {
+    grid-template-columns: 60px 1fr;
+  }
+  .proof-frame .app-main {
+    padding: 10px;
+  }
+  .proof-frame .app-main > h3 {
+    font-size: 19px;
+  }
+  .proof-frame .app-sidebar > strong {
+    font-size: 14px;
+  }
+  .proof-frame .app-sidebar .alliance-mark {
+    width: 18px;
+    height: 18px;
+  }
+  .proof-frame .app-actions {
+    font-size: 5px;
+    gap: 5px;
+  }
+  .proof-frame .app-actions > span:last-child {
+    padding: 4px;
+  }
+  .proof-frame .kanban {
+    gap: 4px;
+  }
+  .proof-frame .kanban article {
+    padding: 6px 4px;
+    gap: 5px;
+  }
+  .deal-visual > .screen {
+    height: 280px;
+  }
+  .deal-visual .screen-nav {
+    padding: 12px;
+  }
+  .deal-visual .screen-nav strong {
+    font-size: 12px;
+  }
+  .deal-visual .web-title {
+    padding: 7px 12px 13px;
+  }
+  .deal-visual .web-title h3 {
+    font-size: 24px;
+  }
+  .deal-visual .web-title p {
+    font-size: 5px;
+  }
+  .deal-visual .web-photo {
+    width: calc(100% - 24px);
+    margin-inline: 12px;
+    height: 115px;
+  }
+  .deal-visual .screen-bottom {
+    font-size: 4px;
+    padding: 11px 12px;
+  }
+}
+@media (max-width: 360px) {
+  .digital-stage {
+    padding: 10px;
+  }
+  .stage-title {
+    font-size: 10px;
+  }
+  .demo-tabs > [data-slot='tabs-trigger'] {
+    font-size: 10px;
+    padding-inline: 7px;
+  }
+  .demo-panel {
+    height: 290px;
+  }
+  .digital-stage .app-main {
+    padding: 13px;
+  }
+  .digital-stage .app-main > h3 {
+    font-size: 20px;
+  }
+  .digital-stage .app-actions {
+    font-size: 7px;
+    gap: 7px;
+  }
+  .digital-stage .app-actions > span:last-child {
+    font-size: 7px;
+    padding: 6px;
+  }
+  .digital-stage .kanban > div {
+    grid-template-columns: 53px 1fr;
+    gap: 7px;
+  }
+  .digital-stage .kanban h4 {
+    font-size: 8px;
+  }
+  .digital-stage .kanban article {
+    padding: 10px 8px;
+  }
+  .digital-stage .kanban article > strong {
+    font-size: 10px;
+  }
+  .digital-stage .kanban small {
+    font-size: 6px;
+  }
+  .digital-stage .kanban article > span {
+    font-size: 8px;
+  }
+  .digital-stage .app-caption {
+    font-size: 7px;
+  }
+  .digital-stage .web-title h3 {
+    font-size: 24px;
+  }
+  .digital-stage .web-title p {
+    font-size: 5px;
+  }
+  .digital-stage .screen-nav > strong {
+    font-size: 12px;
+  }
+  .digital-stage .web-photo {
+    height: 124px;
+  }
+  .digital-stage .screen-bottom {
+    font-size: 4px;
+  }
+  .digital-stage .shop-content h3 {
+    font-size: 18px;
+  }
+  .digital-stage .shop-content p {
+    font-size: 5px;
+  }
+  .digital-stage .shop-content img {
+    height: 192px;
+  }
+  .digital-stage .shop-content {
+    min-height: 192px;
+    padding-inline: 11px;
+    gap: 8px;
+  }
+  .digital-stage .fake-button {
+    font-size: 4px;
+    padding: 6px;
+    gap: 4px;
+  }
+  .stage-caption {
+    font-size: 7px;
+  }
+  .proof-frame .web-title h3 {
+    font-size: 24px;
+  }
+  .proof-frame .web-title p {
+    font-size: 5px;
+  }
+  .proof-frame .web-photo {
+    height: 112px;
+  }
+  .proof-frame .screen-nav strong {
+    font-size: 12px;
+  }
+  .proof-frame .app-shell {
+    grid-template-columns: 51px 1fr;
+  }
+  .proof-frame .app-main {
+    padding: 8px;
+  }
+  .proof-frame .app-main > h3 {
+    font-size: 17px;
+  }
+  .proof-frame .app-sidebar > strong {
+    font-size: 12px;
+  }
+  .proof-frame .app-sidebar .alliance-mark {
+    width: 16px;
+    height: 16px;
+  }
+  .proof-frame .app-sidebar {
+    font-size: 4px;
+  }
+  .proof-frame .app-actions {
+    font-size: 4px;
+  }
+  .proof-frame .kanban article > strong {
+    font-size: 4px;
+  }
+  .proof-frame .kanban article > span {
+    font-size: 3px;
+  }
+  .deal-visual > .screen {
+    height: 257px;
+  }
+  .deal-visual .web-title h3 {
+    font-size: 21px;
+  }
+  .deal-visual .web-title p {
+    font-size: 4px;
+  }
+  .deal-visual .web-photo {
+    height: 104px;
+  }
+  .deal-visual .screen-nav strong {
+    font-size: 11px;
+  }
+  .deal-visual .screen-bottom {
+    font-size: 3px;
+  }
+}

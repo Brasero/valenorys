@@ -1,0 +1,360 @@
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/inter-400.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/inter-500.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/inter-600.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/inter-700.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/manrope-400.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/manrope-500.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/manrope-600.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/manrope-700.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('/fonts/manrope-800.ttf') format('truetype');
+}
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 24px;
+  }
+  body {
+    margin: 0;
+    background: var(--background);
+    color: var(--foreground);
+    font: 16px/1.65 var(--font-body);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  p,
+  figure {
+    margin: 0;
+  }
+  h1 {
+    font-size: 72px;
+    letter-spacing: -0.04em;
+  }
+  h2 {
+    font-size: 45px;
+  }
+  h3 {
+    font-size: 24px;
+    font-weight: 700;
+  }
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+  a,
+  button,
+  input,
+  textarea {
+    touch-action: manipulation;
+  }
+  button,
+  input,
+  textarea {
+    font: inherit;
+  }
+  button,
+  summary {
+    cursor: pointer;
+  }
+  svg {
+    flex-shrink: 0;
+  }
+  img {
+    max-width: 100%;
+  }
+  ::selection {
+    background: var(--primary);
+    color: var(--primary-foreground);
+  }
+  :focus-visible {
+    outline: 3px solid var(--ring);
+    outline-offset: 4px;
+  }
+  button:disabled {
+    cursor: wait;
+  }
+}
+.accent,
+.brand-dot {
+  color: var(--primary);
+}
+.container {
+  width: calc(100% - 112px);
+  max-width: var(--container-width);
+  margin-inline: auto;
+}
+.section {
+  padding-block: 90px;
+}
+.section-heading {
+  text-align: center;
+  max-width: 820px;
+  margin: 0 auto 40px;
+}
+.section-heading > p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--muted-foreground);
+  max-width: 610px;
+  margin: 21px auto 0;
+}
+.small-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted-foreground);
+}
+.fineprint {
+  font-size: 13px !important;
+  color: var(--muted-foreground);
+}
+.skip-link {
+  position: fixed;
+  left: 16px;
+  top: -100px;
+  z-index: 100;
+  background: var(--background);
+  border: 1px solid var(--input);
+  padding: 12px 20px;
+}
+.skip-link:focus {
+  top: 12px;
+}
+.action-link {
+  min-height: 54px;
+  height: auto;
+  padding: 15px 21px;
+  gap: 26px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 8px;
+  justify-content: space-between;
+}
+.action-link svg {
+  width: 18px;
+  height: 18px;
+  transition: transform var(--motion-fast) var(--motion-ease);
+}
+.action-link:hover svg {
+  transform: translate(2px, -2px);
+}
+.action-link[data-variant='outline'] {
+  border-color: var(--input);
+}
+.alliance-mark {
+  display: block;
+  width: 26px;
+  height: 26px;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font: 800 27px/1.2 var(--font-display);
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+}
+.brand .alliance-mark {
+  width: 38px;
+  height: 38px;
+}
+.brand-tag {
+  gap: 9px;
+  padding: 6px 12px;
+  border-radius: 9px;
+  background: var(--background);
+  border-color: var(--border);
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--foreground);
+  font-weight: 500;
+}
+.brand-tag > .alliance-mark {
+  width: 18px;
+  height: 18px;
+}
+.brand-word {
+  position: relative;
+  display: inline-block;
+  white-space: nowrap;
+}
+.alliance-stroke {
+  position: absolute;
+  bottom: -9px;
+  left: 0;
+  width: 100%;
+  height: 11px;
+  fill: none;
+  stroke: var(--primary);
+  stroke-width: 2;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.soft-section {
+  background: var(--muted);
+  border-block: 1px solid var(--border);
+}
+@media (max-width: 1150px) {
+  .container {
+    width: calc(100% - 72px);
+  }
+  h1 {
+    font-size: 64px;
+  }
+  h2 {
+    font-size: 42px;
+  }
+}
+@media (max-width: 900px) {
+  h1 {
+    font-size: 54px;
+  }
+  h2 {
+    font-size: 38px;
+  }
+}
+@media (max-width: 650px) {
+  .container {
+    width: calc(100% - 40px);
+  }
+  .section {
+    padding-block: 58px;
+  }
+  h1 {
+    font-size: 43px;
+    line-height: 1.12;
+  }
+  h2 {
+    font-size: 34px;
+  }
+  .section-heading {
+    margin-bottom: 29px;
+  }
+  .section-heading > p {
+    margin-top: 20px;
+  }
+  .action-link {
+    font-size: 14px;
+    min-height: 54px;
+  }
+  .brand {
+    font-size: 24px;
+  }
+  .brand .alliance-mark {
+    width: 32px;
+    height: 32px;
+  }
+  .brand-tag {
+    font-size: 10px;
+    padding: 6px 10px;
+    gap: 7px;
+  }
+  .brand-tag > .alliance-mark {
+    width: 15px;
+    height: 15px;
+  }
+  .alliance-stroke {
+    height: 8px;
+    bottom: -7px;
+  }
+}
+@media (max-width: 360px) {
+  h1 {
+    font-size: 36px;
+  }
+  h2 {
+    font-size: 30px;
+  }
+  .brand {
+    font-size: 21px;
+  }
+  .brand .alliance-mark {
+    width: 28px;
+    height: 28px;
+  }
+  .brand-tag {
+    font-size: 9px;
+  }
+  .action-link {
+    font-size: 13px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

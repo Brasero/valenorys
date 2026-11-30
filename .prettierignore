@@ -1,0 +1,9 @@
+node_modules
+build
+.adonisjs
+database/schema.ts
+public
+tmp
+playwright-report
+test-results
+package-lock.json

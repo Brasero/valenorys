@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#FFFEFC" />
+    <title data-inertia>Valenorys</title>
+    <link rel="icon" type="image/svg+xml" href="/brand/alliance.svg" />
+    <link rel="preload" href="/fonts/manrope-800.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="preload" href="/fonts/inter-400.ttf" as="font" type="font/ttf" crossorigin />
+    @viteReactRefresh()
+    @vite(['inertia/app.tsx'])
+    @inertiaHead()
+  </head>
+  <body>
+    @inertia()
+  </body>
+</html>
