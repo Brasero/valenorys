@@ -184,8 +184,7 @@ export function ProjectExplorer() {
       <div className="stage-top">
         <div className="stage-title">
           <AllianceMark />
-          <span>Des idées aux interfaces.</span>
-          <span className="stage-signature">L’alliance, en action.</span>
+          <h2>Des idées aux interfaces.</h2>
         </div>
         <TabsList className="demo-tabs" aria-label="Explorer les concepts">
           <TabsTrigger value="web">Site web</TabsTrigger>

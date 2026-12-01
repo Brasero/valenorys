@@ -4,7 +4,7 @@ import MarketingLayout from '~/layouts/marketing'
 import { AllianceMark } from '~/components/brand/alliance'
 import {
   ActionLink,
-  BrandTag,
+  SectionLabel,
   Accent,
   SectionHeading,
   formatPrice,
@@ -24,17 +24,19 @@ export default function Christmas({ campaign }: MarketingPageProps) {
           content="Un site professionnel d’une page à 490 €, domaine et hébergement standard inclus pendant un an. Offre de lancement Valenorys, Noël 2026."
         />
       </Head>
-      <section className="container centered-hero christmas-hero">
-        <BrandTag>Un nouveau site. Un nouvel élan.</BrandTag>
-        <h1>
-          Une présence professionnelle.
-          <br />
-          <Accent>Pour votre prochain chapitre.</Accent>
-        </h1>
-        <p className="hero-description">
-          Votre savoir-faire mérite une vitrine à son image. Créons votre site d’une page,
-          simplement.
-        </p>
+      <section className="container christmas-hero">
+        <SectionLabel>Le forfait de Noël · 2026</SectionLabel>
+        <div className="christmas-intro">
+          <h1>
+            Un site à votre image.
+            <br />
+            <Accent>Un départ à {formatPrice(campaign.priceCents)}.</Accent>
+          </h1>
+          <p className="hero-description">
+            Votre savoir-faire mérite une vitrine à son image. Créons votre site d’une page,
+            simplement.
+          </p>
+        </div>
         {!campaign.isOpen && (
           <Alert className="campaign-closed">
             <AlertTitle>La campagne de Noël est terminée.</AlertTitle>
@@ -98,7 +100,8 @@ export default function Christmas({ campaign }: MarketingPageProps) {
         </div>
       </section>
       <Reassurance christmas />
-      <section className="container section">
+      <section className="container section inclusions-section">
+        <SectionLabel index="01">Le périmètre</SectionLabel>
         <SectionHeading description="Vous savez ce que comprend votre site avant de vous engager.">
           L’essentiel pour démarrer.
           <br />

@@ -27,6 +27,7 @@ export default function MarketingLayout({
 }) {
   const [menuOpen, setMenuOpen] = useState(false)
   const source: InquirySource = christmas && campaign?.isOpen ? 'christmas' : 'home'
+  const contactHref = contact ? '#contact' : '/#contact'
   const links = [
     { label: 'Nos solutions', href: '/#solutions' },
     { label: 'Les concepts', href: '/#demonstrations' },
@@ -72,7 +73,9 @@ export default function MarketingLayout({
                   {link.label}
                 </a>
               ))}
-              <ActionLink href="#contact">Parlons de votre projet</ActionLink>
+              <ActionLink className="header-contact" href={contactHref}>
+                Parlons de votre projet
+              </ActionLink>
             </nav>
             <Sheet open={menuOpen} onOpenChange={setMenuOpen}>
               <SheetTrigger asChild>
@@ -92,7 +95,7 @@ export default function MarketingLayout({
                       {link.label}
                     </a>
                   ))}
-                  <ActionLink href="/#contact" onClick={() => setMenuOpen(false)}>
+                  <ActionLink href={contactHref} onClick={() => setMenuOpen(false)}>
                     Parlons de votre projet
                   </ActionLink>
                 </nav>

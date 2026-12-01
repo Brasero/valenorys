@@ -26,7 +26,7 @@ test('les deux pages rendent le contenu côté serveur et se réorganisent', asy
   expect(browserErrors).toEqual([])
 })
 
-test('les onglets et le menu mobile se pilotent au clavier', async ({ page }) => {
+test('les onglets et le menu mobile se pilotent au clavier', async ({ page }, testInfo) => {
   await page.goto('/')
   // Radix makes the SSR tablist tabbable after its focus handlers are mounted.
   await expect(page.getByRole('tablist', { name: 'Explorer les concepts' })).toHaveAttribute(
@@ -49,22 +49,25 @@ test('les onglets et le menu mobile se pilotent au clavier', async ({ page }) =>
   const menu = page.getByRole('button', { name: 'Ouvrir le menu' })
   await menu.click()
   await expect(page.getByRole('dialog')).toBeVisible()
+  await page.screenshot({ path: testInfo.outputPath('menu-mobile.png') })
   await page.keyboard.press('Escape')
   await expect(page.getByRole('dialog')).not.toBeVisible()
   await expect(menu).toBeFocused()
 })
 
-test('la demande affiche les erreurs puis la confirmation réelle', async ({ page }) => {
+test('la demande affiche les erreurs puis la confirmation réelle', async ({ page }, testInfo) => {
   await page.goto('/#contact')
   await page.getByRole('button', { name: 'Demander un premier échange' }).click()
   await expect(page.locator('#company')).toHaveAttribute('aria-invalid', 'true')
   await expect(page.locator('#company')).toBeFocused()
+  await page.locator('#contact').screenshot({ path: testInfo.outputPath('contact-erreurs.png') })
   await page.locator('#company').fill('Atelier E2E')
   await page.locator('#name').fill('Camille Exemple')
   await page.locator('#email').fill('parcours@example.test')
   await page.getByRole('button', { name: 'Demander un premier échange' }).click()
   await expect(page.getByRole('status')).toContainText('Votre demande a bien été enregistrée.')
   await expect(page.locator('#company')).toHaveValue('')
+  await page.locator('#contact').screenshot({ path: testInfo.outputPath('contact-confirme.png') })
 })
 
 test('les pages, les concepts et le catalogue passent les contrôles automatiques AA', async ({
@@ -100,4 +103,28 @@ test('les pages, les concepts et le catalogue passent les contrôles automatique
       }
     }
   }
+})
+
+test('la landing conserve le forfait et enregistre une demande de Noël', async ({ page }) => {
+  await page.goto('/noel')
+  await expect(page.locator('.deal-price')).toContainText('490')
+  await expect(page.locator('.deal-payments')).toContainText('245')
+  await page.getByRole('link', { name: 'Réserver mon site internet', exact: true }).click()
+  await expect(page.locator('#contact')).toBeInViewport()
+  await expect(page.locator('input[name="source"]')).toHaveValue('christmas')
+  await page.locator('#company').fill('Atelier Noël E2E')
+  await page.locator('#name').fill('Camille Exemple')
+  await page.locator('#email').fill('noel@example.test')
+  await page.getByRole('button', { name: 'Demander mon créneau', exact: true }).click()
+  await expect(page.getByRole('status')).toContainText('Votre demande a bien été enregistrée.')
+})
+
+test('les pages sans formulaire renvoient vers le contact de l’accueil', async ({ page }) => {
+  await page.goto('/design-system')
+  await page
+    .getByRole('navigation', { name: 'Navigation principale', exact: true })
+    .getByRole('link', { name: 'Parlons de votre projet', exact: true })
+    .click()
+  await expect(page).toHaveURL(/\/#contact$/)
+  await expect(page.locator('#company')).toBeVisible()
 })

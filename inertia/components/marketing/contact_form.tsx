@@ -7,6 +7,7 @@ import { Input } from '~/components/ui/input'
 import { Label } from '~/components/ui/label'
 import { Textarea } from '~/components/ui/textarea'
 import { Alert, AlertDescription, AlertTitle } from '~/components/ui/alert'
+import { SectionLabel } from '~/components/brand/primitives'
 import type { InquirySource } from '~/types/marketing'
 
 function FocusErrors({
@@ -43,6 +44,7 @@ export function ContactForm({ source = 'home' }: { source?: InquirySource }) {
     <section id="contact" className="contact-section" ref={container}>
       <div className="container contact-grid">
         <div>
+          <SectionLabel>La suite commence ici</SectionLabel>
           <h2>
             {christmas ? (
               <>

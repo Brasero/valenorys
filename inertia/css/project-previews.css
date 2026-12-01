@@ -1219,3 +1219,8 @@
     font-size: 3px;
   }
 }
+
+/* Keep the ceramic object visible in narrow illustrative crops. */
+.screen-shop .shop-content img {
+  object-position: 72% 50%;
+}

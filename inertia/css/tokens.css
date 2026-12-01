@@ -25,7 +25,8 @@
   --radius: 0.75rem;
   --font-body: 'Inter', sans-serif;
   --font-display: 'Manrope', sans-serif;
-  --container-width: 78rem;
+  --container-width: 84rem;
+  --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
   --motion-fast: 180ms;
   --motion-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
 }

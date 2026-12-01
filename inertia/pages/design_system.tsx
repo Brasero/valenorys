@@ -3,7 +3,7 @@ import { Head } from '@inertiajs/react'
 import { CheckCircle2, ArrowUpRight } from 'lucide-react'
 import MarketingLayout from '~/layouts/marketing'
 import { AllianceMark, Wordmark } from '~/components/brand/alliance'
-import { ActionLink, BrandTag } from '~/components/brand/primitives'
+import { ActionLink, BrandTag, SectionLabel } from '~/components/brand/primitives'
 import { Button } from '~/components/ui/button'
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '~/components/ui/card'
 import { Badge } from '~/components/ui/badge'
@@ -83,6 +83,7 @@ export default function DesignSystem() {
             l’application.
           </p>
           <div className="type-examples">
+            <SectionLabel index="01">Un repère dans la page</SectionLabel>
             <h2>Une idée. Une alliance.</h2>
             <h3>Une présence qui vous ressemble.</h3>
             <p>

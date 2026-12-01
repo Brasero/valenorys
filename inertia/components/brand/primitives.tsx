@@ -51,6 +51,15 @@ export function SectionHeading({
 export function Accent({ children, className }: { children: ReactNode; className?: string }) {
   return <span className={cn('accent', className)}>{children}</span>
 }
+export function SectionLabel({ index, children }: { index?: string; children: ReactNode }) {
+  return (
+    <p className="section-label">
+      {index && <span>{index} /</span>}
+      {children}
+    </p>
+  )
+}
+
 export function formatPrice(cents: number) {
   return new Intl.NumberFormat('fr-FR', {
     style: 'currency',

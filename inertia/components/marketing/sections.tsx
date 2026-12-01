@@ -1,14 +1,13 @@
 import type { ReactNode } from 'react'
 import { ArrowUpRight, Check } from 'lucide-react'
-import { Card } from '~/components/ui/card'
 import {
   Accordion,
   AccordionContent,
   AccordionItem,
   AccordionTrigger,
 } from '~/components/ui/accordion'
-import { SectionHeading, Accent } from '~/components/brand/primitives'
-import { ApplicationPreview, WebsitePreview } from './previews'
+import { SectionHeading, SectionLabel, Accent } from '~/components/brand/primitives'
+import { ShopPreview, WebsitePreview } from './previews'
 import {
   services,
   process,
@@ -34,40 +33,39 @@ export function Reassurance({ christmas = false }: { christmas?: boolean }) {
 }
 export function Services() {
   return (
-    <section id="solutions" className="container section">
-      <SectionHeading description="Des expertises complémentaires pour créer votre présence en ligne, développer votre activité et simplifier vos outils.">
-        Votre ambition.
+    <section id="solutions" className="container section services-section">
+      <SectionLabel index="02">Nos expertises</SectionLabel>
+      <SectionHeading description="Une vitrine pour vous faire connaître. Une boutique pour vendre. Un outil pour travailler mieux. Nous partons de votre besoin.">
+        Le bon outil.
         <br />
-        <Accent>La solution qui va avec.</Accent>
+        <Accent>Pour la bonne ambition.</Accent>
       </SectionHeading>
-      <div className="service-grid">
-        {services.map((service) => (
-          <Card key={service.id} className="service-card gap-0 shadow-none">
-            <div className="service-top">
-              <span className="service-icon">
-                <service.icon aria-hidden="true" />
-              </span>
-              <span>{service.category}</span>
-            </div>
-            <h3>{service.title}</h3>
-            <p>{service.description}</p>
-            <a href="#contact">
-              Parlons de ce besoin
+      <ol className="service-list">
+        {services.map((service, index) => (
+          <li key={service.id}>
+            <a className="service-row" href="#contact">
+              <span className="service-index">0{index + 1}</span>
+              <div>
+                <h3>{service.category}</h3>
+                <span>{service.title}</span>
+              </div>
+              <p>{service.description}</p>
               <ArrowUpRight aria-hidden="true" />
             </a>
-          </Card>
+          </li>
         ))}
-      </div>
+      </ol>
     </section>
   )
 }
 export function Proofs() {
   return (
     <section id="demonstrations" className="container section proof-section">
-      <SectionHeading description="Un site qui présente votre univers. Une application qui simplifie votre quotidien. Voici deux concepts de démonstration.">
-        Du concret.
+      <SectionLabel index="03">Le champ des possibles</SectionLabel>
+      <SectionHeading description="Deux univers, deux façons de donner vie à une activité. Des concepts de démonstration pour imaginer votre prochain site ou votre boutique.">
+        Votre différence.
         <br />
-        <Accent>Pour vous projeter.</Accent>
+        <Accent>À l’écran.</Accent>
       </SectionHeading>
       <div className="proof-grid">
         <figure>
@@ -81,11 +79,11 @@ export function Proofs() {
         </figure>
         <figure>
           <div className="proof-frame">
-            <ApplicationPreview />
+            <ShopPreview />
           </div>
           <figcaption>
-            <strong>Vos projets, au même endroit.</strong>
-            <span>Application métier · Données fictives</span>
+            <strong>Un savoir-faire à découvrir.</strong>
+            <span>E-commerce · Concept fictif</span>
           </figcaption>
         </figure>
       </div>
@@ -95,8 +93,9 @@ export function Proofs() {
 export function Process({ christmas = false }: { christmas?: boolean }) {
   const items = christmas ? christmasProcess : process
   return (
-    <section id={christmas ? undefined : 'agence'} className="soft-section">
+    <section id={christmas ? undefined : 'agence'} className="method-section">
       <div className="container section">
+        <SectionLabel index={christmas ? '02' : '04'}>La méthode Valenorys</SectionLabel>
         <SectionHeading
           description={
             christmas
@@ -135,10 +134,13 @@ export function Faq({ christmas = false }: { christmas?: boolean }) {
   const questions = christmas ? christmasQuestions : homeQuestions
   return (
     <section className="container section faq">
-      <h2>
-        Des questions ?<br />
-        Des réponses claires.
-      </h2>
+      <div>
+        <SectionLabel>Avant de se lancer</SectionLabel>
+        <h2>
+          Des questions ?<br />
+          Des réponses claires.
+        </h2>
+      </div>
       <Accordion type="single" collapsible>
         {questions.map((item, index) => (
           <AccordionItem key={item.question} value={`question-${index}`}>
