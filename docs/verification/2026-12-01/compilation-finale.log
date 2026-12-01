@@ -1,0 +1,67 @@
+npm notice run valenorys@0.1.0 build
+npm notice run node ace build
+[ info ] loading hooks...
+[ info ] generating indexes...
+[ info ] codegen: created 6 file(s)
+[ info ] cleaning up output directory (build)
+[ info ] building assets with vite
+vite v8.4.0 building client environment for production...
+transforming...
+
+/fonts/inter-400.ttf referenced in /fonts/inter-400.ttf didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/fonts/inter-500.ttf referenced in /fonts/inter-500.ttf didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/fonts/inter-600.ttf referenced in /fonts/inter-600.ttf didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/fonts/inter-700.ttf referenced in /fonts/inter-700.ttf didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/fonts/manrope-400.ttf referenced in /fonts/manrope-400.ttf didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/fonts/manrope-500.ttf referenced in /fonts/manrope-500.ttf didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/fonts/manrope-600.ttf referenced in /fonts/manrope-600.ttf didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/fonts/manrope-700.ttf referenced in /fonts/manrope-700.ttf didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/fonts/manrope-800.ttf referenced in /fonts/manrope-800.ttf didn't resolve at build time, it will remain unchanged to be resolved at runtime
+✓ 2902 modules transformed.
+rendering chunks...
+computing gzip size...
+public/assets/.vite/manifest.json          2.62 kB │ gzip:   0.51 kB
+public/assets/app-bBZBuxbV.css            82.97 kB │ gzip:  15.14 kB
+public/assets/server_error-D_6REWyr.js     0.51 kB │ gzip:   0.33 kB
+public/assets/not_found-CHpiqrnv.js        0.54 kB │ gzip:   0.34 kB
+public/assets/privacy-Bq0FfJxq.js          1.30 kB │ gzip:   0.64 kB
+public/assets/home-BNLYmnhK.js             2.38 kB │ gzip:   0.97 kB
+public/assets/christmas-7AtjraYX.js        4.15 kB │ gzip:   1.51 kB
+public/assets/design_system-3rkGWxBO.js   10.54 kB │ gzip:   3.73 kB
+public/assets/sections-BGi9hM1Z.js        14.22 kB │ gzip:   4.60 kB
+public/assets/accordion-BpUb48Jt.js       25.12 kB │ gzip:   8.00 kB
+public/assets/marketing-CRYsXMQj.js       89.66 kB │ gzip:  28.88 kB
+public/assets/app-CBLbYq_L.js            386.55 kB │ gzip: 120.98 kB
+
+✓ built in 313ms
+vite v8.4.0 building ssr environment for production...
+transforming...
+✓ 32 modules transformed.
+rendering chunks...
+computing gzip size...
+public/assets/server/.vite/manifest.json   0.12 kB │ gzip:  0.10 kB
+public/assets/server/ssr.js               78.50 kB │ gzip: 17.27 kB
+
+✓ built in 11ms
+[ info ] compiling typescript source (tsc)
+[ info ] created ace file (build/ace.js)
+[ info ] copying meta files to the output directory
+[ success ] build completed
+
+╭────────────────────────────────────────────────────────────────────────╮
+│    Run the following commands to start the server in production        │
+│────────────────────────────────────────────────────────────────────────│
+│                                                                        │
+│    ❯ cd build                                                          │
+│    ❯ npm ci --omit="dev"                                               │
+│    ❯ node bin/server.js                                                │
+│                                                                        │
+╰────────────────────────────────────────────────────────────────────────╯

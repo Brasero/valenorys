@@ -1,0 +1,21 @@
+npm notice run valenorys@0.1.0 test:e2e
+npm notice run playwright test
+[WebServer] (node:55113) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:55185) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:55212) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 6 tests using 1 worker
+
+(node:55262) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [chromium] › tests/e2e/marketing.spec.ts:4:1 › les deux pages rendent le contenu côté serveur et se réorganisent (2.8s)
+  ✓  2 [chromium] › tests/e2e/marketing.spec.ts:29:1 › les onglets et le menu mobile se pilotent au clavier (638ms)
+  ✓  3 [chromium] › tests/e2e/marketing.spec.ts:58:1 › la demande affiche les erreurs puis la confirmation réelle (729ms)
+  ✓  4 [chromium] › tests/e2e/marketing.spec.ts:73:1 › les pages, les concepts et le catalogue passent les contrôles automatiques AA (6.0s)
+  ✓  5 [chromium] › tests/e2e/marketing.spec.ts:108:1 › la landing conserve le forfait et enregistre une demande de Noël (659ms)
+  ✓  6 [chromium] › tests/e2e/marketing.spec.ts:122:1 › les pages sans formulaire renvoient vers le contact de l’accueil (783ms)
+
+  6 passed (14.4s)

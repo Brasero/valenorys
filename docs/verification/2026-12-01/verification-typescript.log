@@ -1,0 +1,11 @@
+npm notice run valenorys@0.1.0 pretypecheck
+npm notice run npm run codegen
+npm notice run valenorys@0.1.0 codegen
+npm notice run node ace codegen
+[ info ] loading hooks...
+[ info ] generating indexes...
+[ info ] codegen: created 6 file(s)
+[ info ] tuyau: created api client registry (./.adonisjs/client/registry) (631 μs)
+[ success ] Codegen files generated
+npm notice run valenorys@0.1.0 typecheck
+npm notice run tsc --noEmit && tsc --noEmit --project inertia/tsconfig.json && tsc --noEmit --project tests/e2e/tsconfig.json

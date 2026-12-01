@@ -1,0 +1,691 @@
+{
+  "format_version": "1.0",
+  "is_template": false,
+  "status": "passed",
+  "scope": "Vérification ciblée de la refonte Valenorys : accueil, Noël et composants partagés ; ne vaut ni validation esthétique utilisateur ni audit complet WCAG.",
+  "captured_at": "2026-12-01T10:33:04.634Z",
+  "source": {
+    "revision": "9b569cce29da227baf9f80b82ea948f2071b9eb3",
+    "working_tree_dirty": false,
+    "files": [
+      {
+        "path": "../../../app/services/campaign.ts",
+        "sha256": "f5fabb1a66d88df30928f31f5319a7d28f00dd8b74da07c15060e0740db29d5e"
+      },
+      {
+        "path": "../../../components.json",
+        "sha256": "cc9b1fb707421b2bbee53e974ccdb3b5e6b4fdcfca44edef907a27ea55f37864"
+      },
+      {
+        "path": "../../../config/inertia.ts",
+        "sha256": "02586ddf6f1269fcd23788fd34981cdcc40359ed0369670c3dbe08b4d66aeb79"
+      },
+      {
+        "path": "../../../inertia/app.tsx",
+        "sha256": "ba8ad1abb090e9601eb17901f168ecdbc570fe9e10d58630d0f83f214c20a98b"
+      },
+      {
+        "path": "../../../inertia/client.ts",
+        "sha256": "733fabc8d39b0b48dc2ee3e5f7b7545c16f69c220bf5abc140d99c499743cbe3"
+      },
+      {
+        "path": "../../../inertia/components/brand/alliance.tsx",
+        "sha256": "82ab005515914b9dea8c5feccac0e381d47ee8ffec100dfae51879af1baa65c2"
+      },
+      {
+        "path": "../../../inertia/components/brand/primitives.tsx",
+        "sha256": "db434858bc63fdf3b9f3efef7dc6036e220f760faa6ff363baab6307145bf12e"
+      },
+      {
+        "path": "../../../inertia/components/marketing/contact_form.tsx",
+        "sha256": "e5dee543dd1792e9bc0f74bc3ad53fa4b20a82d3e3f24258c6b4bc3125bd38cd"
+      },
+      {
+        "path": "../../../inertia/components/marketing/previews.tsx",
+        "sha256": "bde94a5d4bbb419ad6dec0cfd5de1d3216e0116771082eea1368c6cfc1bd9666"
+      },
+      {
+        "path": "../../../inertia/components/marketing/sections.tsx",
+        "sha256": "782dbddcb95b9bbb0ee7dfc4d2d241aefa8d8550ec311549d1840950c513dbcd"
+      },
+      {
+        "path": "../../../inertia/components/ui/accordion.tsx",
+        "sha256": "1c6ae8aab991c9e56e18ca55b95a6ed05e70a8de0dacbade110dd541e7cd7246"
+      },
+      {
+        "path": "../../../inertia/components/ui/alert.tsx",
+        "sha256": "70e63e776c503d5bb8d9ba17e2a0e311b91b2029f321a9dd3ddba2779b5e85ad"
+      },
+      {
+        "path": "../../../inertia/components/ui/badge.tsx",
+        "sha256": "ff6404a1ba4c4a9a71102ce85447f723d7194d6b47fb9c4474d8465fa1cf3fec"
+      },
+      {
+        "path": "../../../inertia/components/ui/button.tsx",
+        "sha256": "98da02f2e59a4276b249e45af69431d8db46e90abb3e934bc02d2673e20e888c"
+      },
+      {
+        "path": "../../../inertia/components/ui/card.tsx",
+        "sha256": "e12d4792c16ae8764bdc94cb95f9d8d955ccacb1835b3d3f40074f8fcab5fb73"
+      },
+      {
+        "path": "../../../inertia/components/ui/input.tsx",
+        "sha256": "ef0872b3defdb696f62543c0e6741a807e51fb37b3ea2a0ed4084bd637a48d23"
+      },
+      {
+        "path": "../../../inertia/components/ui/label.tsx",
+        "sha256": "4fa813379158675997e50dca163a65cc5badfeb861547188004bfa23b2bb2b10"
+      },
+      {
+        "path": "../../../inertia/components/ui/separator.tsx",
+        "sha256": "7f289f19f8e47832c3f6c2842b47bdd3bdf249d1d69e3d90f360d87817cf95c6"
+      },
+      {
+        "path": "../../../inertia/components/ui/sheet.tsx",
+        "sha256": "0891293f1072bc376616361a47a92a548cf228722fb2804a778f67e9ca292949"
+      },
+      {
+        "path": "../../../inertia/components/ui/tabs.tsx",
+        "sha256": "bfd7d628274810ab2388921db5b78ae8ca5d319f2d546c9500e4fee446acb703"
+      },
+      {
+        "path": "../../../inertia/components/ui/textarea.tsx",
+        "sha256": "bbe521a698a439c145fc5b8e6abb1961131547b78e25864f3d29945364b2cced"
+      },
+      {
+        "path": "../../../inertia/css/app.css",
+        "sha256": "5caa68d537145af67a7df9f159db578f3f4d3168e3a6c8879f3adf1cf7599d5d"
+      },
+      {
+        "path": "../../../inertia/css/base.css",
+        "sha256": "d84ee2bbe9e32779b48941664ee7b22dfd7dce7318a4a965a8cb19bc2adb70c2"
+      },
+      {
+        "path": "../../../inertia/css/marketing.css",
+        "sha256": "c82711b3435857a68772d1a40032a2a1b2ccd9600850295c78e755a8d2bcf1ed"
+      },
+      {
+        "path": "../../../inertia/css/project-previews.css",
+        "sha256": "310a8698bd7553a6bc50990fb34f5c8bbd19785b976296b31bab36ccf9bde5cb"
+      },
+      {
+        "path": "../../../inertia/css/tokens.css",
+        "sha256": "4185475652828a70349033c186a8ddf4ee675b6b98a0086cd99b9cc672c65426"
+      },
+      {
+        "path": "../../../inertia/hooks/use_css_tokens.ts",
+        "sha256": "b9e45dd18012f593a94abff69e792d14fb6d9638ab3824aeaa02a88b7e11c0ba"
+      },
+      {
+        "path": "../../../inertia/layouts/marketing.tsx",
+        "sha256": "2686252134aa9161205574f428fcff777742b196e564dd700d1b4cd8a7c8cef2"
+      },
+      {
+        "path": "../../../inertia/lib/content.ts",
+        "sha256": "3994b56d8e57ccf7bf6bc0beb17ddafb1350cd0b649932b35f7cab8b74d81be1"
+      },
+      {
+        "path": "../../../inertia/lib/contrast.ts",
+        "sha256": "87b96d6956c788960acdeb29a6c14df0406d7143614db4056407463c738c03f2"
+      },
+      {
+        "path": "../../../inertia/lib/utils.ts",
+        "sha256": "e46429536f43f5910f5b2b0c50bb2769b510a4558bb4b5d20a3b0a9091dbf7c3"
+      },
+      {
+        "path": "../../../inertia/pages/christmas.tsx",
+        "sha256": "82582260215a414388a170fcc4b8aafa1d341009db63a5f1800a392ef658dd26"
+      },
+      {
+        "path": "../../../inertia/pages/design_system.tsx",
+        "sha256": "50b1e18ece0765cc0468d61cb2b56b65143a86799b67789b484b864652988c14"
+      },
+      {
+        "path": "../../../inertia/pages/errors/not_found.tsx",
+        "sha256": "78f0d7cf9fb6bbcc88b86f08ee15f4c5c7719f4cab9d43f4493569cc5e260a54"
+      },
+      {
+        "path": "../../../inertia/pages/errors/server_error.tsx",
+        "sha256": "01a73304cabaa7614f9ddefcdeced38d222ff94c19c2a89a387d92fd0c2bd68f"
+      },
+      {
+        "path": "../../../inertia/pages/home.tsx",
+        "sha256": "4b3740d73eb4b040bbb8b2b6a4cd89e87d0042e9e5db2795948fdf4d40ad83c4"
+      },
+      {
+        "path": "../../../inertia/pages/privacy.tsx",
+        "sha256": "3b071acf6143da0c47faf36b20f77cce31d01c33b1de9d2e0136ec729694fa3a"
+      },
+      {
+        "path": "../../../inertia/ssr.tsx",
+        "sha256": "62bce3ec5c6933a2170357182206ad54203e2b7fb3f35f4082aec70ddecbce59"
+      },
+      {
+        "path": "../../../inertia/tsconfig.json",
+        "sha256": "7a09c71a5bde9f49ef7a66861dcc2312c9a791a53c9d6b6b15a668d6f6c077e0"
+      },
+      {
+        "path": "../../../inertia/types.ts",
+        "sha256": "32297246ef2300eaf00ee91bc2c38daf97ad60ab4d553e5157ca0479a7e2eac5"
+      },
+      {
+        "path": "../../../inertia/types/marketing.ts",
+        "sha256": "1cc31b5190736147b25de8b9886823d669452e8e6673871909bb6b5ced39e91b"
+      },
+      {
+        "path": "../../../public/brand/alliance.svg",
+        "sha256": "28a2b91ef60f7a0c33f4ed99fdcf1aa9208f9b8b724445928de408e71b05ad5e"
+      },
+      {
+        "path": "../../../public/fonts/LICENCE-Inter.txt",
+        "sha256": "5dd548d31a85f756e01d63e00d7faf1e324103ed3e9102fcbbabf2cc2db6dd39"
+      },
+      {
+        "path": "../../../public/fonts/LICENCE-Manrope.txt",
+        "sha256": "d6a309fcfb963d329a93baf9df66fa5f3c23a4be2b5f67edf24d6cafecde12ac"
+      },
+      {
+        "path": "../../../public/fonts/inter-400.ttf",
+        "sha256": "1b08e7fc267a5c7e1d614100f604b83e7e8a0be241f0f288faa2b3ac93a683ba"
+      },
+      {
+        "path": "../../../public/fonts/inter-500.ttf",
+        "sha256": "8c883f63b2c4157d997319f2c8bc6995ed4357ef371940d31ca159004a4aae63"
+      },
+      {
+        "path": "../../../public/fonts/inter-600.ttf",
+        "sha256": "e7a1aaf7eda9f2fad4131725fa556265ec75ca7b2d756260173a040363e8d4f7"
+      },
+      {
+        "path": "../../../public/fonts/inter-700.ttf",
+        "sha256": "b37284b5701b6b168dfc770aa1a4ac492106422fd3ba76bc7641e37434e8019c"
+      },
+      {
+        "path": "../../../public/fonts/manrope-400.ttf",
+        "sha256": "ed335894f8d954263675f7e457bf657374d8b7be629be4dc43aef97c309ad3ae"
+      },
+      {
+        "path": "../../../public/fonts/manrope-500.ttf",
+        "sha256": "437dc9f921739a6893128fa4dfc299424951148475815a9a213a46457878c42b"
+      },
+      {
+        "path": "../../../public/fonts/manrope-600.ttf",
+        "sha256": "68ed4be49ec7d32f07b42f9232dc01ca1df7a77be1d9b0731aac74db58235f34"
+      },
+      {
+        "path": "../../../public/fonts/manrope-700.ttf",
+        "sha256": "ea1f264039fed13fd36e6d6f49fcae4fe7007def02cf2972b5c7f6d6f1349d06"
+      },
+      {
+        "path": "../../../public/fonts/manrope-800.ttf",
+        "sha256": "a8291b05b2732801abdbbb6d06866c57431c3b990638462423e692151b5e0895"
+      },
+      {
+        "path": "../../../public/images/architecture.png",
+        "sha256": "3a9329aad8a5ceb5c02f17b9293022da4f7161d8c708a4055add3b38ff334897"
+      },
+      {
+        "path": "../../../public/images/ceramique.png",
+        "sha256": "b557ad79afda9aff0b0358f7a429ab1512b4b6646fc2f3aba5395dc13ac1fa93"
+      },
+      {
+        "path": "../../../public/images/provenance.json",
+        "sha256": "7c9f976b4f85ff112b4bd23c5e535f91235ba4b238a9326b5e422a9fcd948ead"
+      },
+      {
+        "path": "../../../resources/views/inertia_layout.edge",
+        "sha256": "230721fbd5dc21bc2c91525afce9052f5dd8f78f3fbf30c10c387d7349417584"
+      },
+      {
+        "path": "../../../tests/e2e/marketing.spec.ts",
+        "sha256": "b1ebd03b4f7c73fc73a4e19a9906cd8b162ac94bae94469f9ac3ceb36b29a1c8"
+      },
+      {
+        "path": "../../../tests/e2e/tsconfig.json",
+        "sha256": "89e86f69fa130c1f7398abebfdd60f64bcd23c912fe547a22496b581e9cd707a"
+      },
+      {
+        "path": "../../../vite.config.ts",
+        "sha256": "91091bfe9ba8fe25a6bb446b8bbe0c05c414a06491990747b19b1c2a75279759"
+      }
+    ]
+  },
+  "source_snapshot": "a983421730564c302a6b34bc7fa4e6bb00eefb0eeefcf002b501f05b2797c003",
+  "target": {
+    "kind": "generated_image_and_specification",
+    "path": "cible-direction.png",
+    "sha256": "c193f4a1ddb0d0f195d04750f6beb32c366a545f75476463340cb8637640156f",
+    "image_dimensions_px": {
+      "width": 1487,
+      "height": 1058
+    },
+    "approval_basis": "Direction retenue et inspectée par l’agent à partir du brief existant ; pas de validation explicite de cette nouvelle composition par l’utilisateur.",
+    "specification_path": "direction.md",
+    "specification_sha256": "176c8b92e61fa421550380c45020033d9f7e5112344934ce049d66508c824cf5"
+  },
+  "captures": [
+    {
+      "id": "accueil-desktop",
+      "path": "accueil-desktop.png",
+      "sha256": "49fe6b3362d4f048c1cecc8ce10c87796525301f28019fbe4126ecb2bdaf8710",
+      "captured_at": "2026-12-01T10:33:02.696Z",
+      "state": "/, état initial, desktop",
+      "viewport_css_px": {
+        "width": 1440,
+        "height": 1000
+      },
+      "device_scale_factor": 1,
+      "image_dimensions_px": {
+        "width": 1440,
+        "height": 5122
+      },
+      "inspection_method": "Capture conservée en complément ; pas de revue individuelle de ce fichier dans la dernière série",
+      "observed_result": null,
+      "source_snapshot": "a983421730564c302a6b34bc7fa4e6bb00eefb0eeefcf002b501f05b2797c003"
+    },
+    {
+      "id": "accueil-apercu",
+      "path": "accueil-apercu.png",
+      "sha256": "2f535403c379cd9f9993e32abc16d46eaab6f436ef497c117eb92cf6d4ff43b1",
+      "captured_at": "2026-12-01T10:33:02.742Z",
+      "state": "Accueil : premier écran, comparaison à la cible",
+      "viewport_css_px": {
+        "width": 1440,
+        "height": 1000
+      },
+      "device_scale_factor": 1,
+      "image_dimensions_px": {
+        "width": 1440,
+        "height": 1000
+      },
+      "inspection_method": "Inspection visuelle via view_image, complétée par tests lorsque mentionnés",
+      "observed_result": "Comparé à la cible : titre asymétrique en trois lignes, explication et action à droite, explorateur sur crème. Logo Alliance réel et composants existants conservés.",
+      "source_snapshot": "a983421730564c302a6b34bc7fa4e6bb00eefb0eeefcf002b501f05b2797c003"
+    },
+    {
+      "id": "accueil-mobile",
+      "path": "accueil-mobile.png",
+      "sha256": "cb68750e2bd3171a385bc6ff9228061f7ed668952d323ff2879af3b760ecb4fd",
+      "captured_at": "2026-12-01T10:33:02.949Z",
+      "state": "/, état initial, mobile",
+      "viewport_css_px": {
+        "width": 390,
+        "height": 900
+      },
+      "device_scale_factor": 1,
+      "image_dimensions_px": {
+        "width": 390,
+        "height": 6820
+      },
+      "inspection_method": "Inspection visuelle via view_image, complétée par tests lorsque mentionnés",
+      "observed_result": "Revue complète de la page : ordre de lecture, services en lignes, illustrations fictives, méthode graphite et formulaire en une colonne.",
+      "source_snapshot": "a983421730564c302a6b34bc7fa4e6bb00eefb0eeefcf002b501f05b2797c003"
+    },
+    {
+      "id": "noel-desktop",
+      "path": "noel-desktop.png",
+      "sha256": "ff4ebc27d914167927c301b98f45bce86cec5f10ca17d5ecdf216e969741e384",
+      "captured_at": "2026-12-01T10:33:03.216Z",
+      "state": "/noel, état initial, desktop",
+      "viewport_css_px": {
+        "width": 1440,
+        "height": 1000
+      },
+      "device_scale_factor": 1,
+      "image_dimensions_px": {
+        "width": 1440,
+        "height": 3662
+      },
+      "inspection_method": "Inspection visuelle via view_image, complétée par tests lorsque mentionnés",
+      "observed_result": "Prix, acompte et solde lisibles ; composition en deux colonnes, contenu inclus et conditions conservés.",
+      "source_snapshot": "a983421730564c302a6b34bc7fa4e6bb00eefb0eeefcf002b501f05b2797c003"
+    },
+    {
+      "id": "noel-mobile",
+      "path": "noel-mobile.png",
+      "sha256": "70b87d19165c22dfb83ca0976aac795c2d86b4646da8211d7c4bbde2a71dc978",
+      "captured_at": "2026-12-01T10:33:03.383Z",
+      "state": "/noel, état initial, mobile",
+      "viewport_css_px": {
+        "width": 390,
+        "height": 900
+      },
+      "device_scale_factor": 1,
+      "image_dimensions_px": {
+        "width": 390,
+        "height": 5088
+      },
+      "inspection_method": "Inspection visuelle via view_image, complétée par tests lorsque mentionnés",
+      "observed_result": "Revue complète : titre, offre et formulaire adaptatifs ; absence de texte coupé et de débordement visible.",
+      "source_snapshot": "a983421730564c302a6b34bc7fa4e6bb00eefb0eeefcf002b501f05b2797c003"
+    },
+    {
+      "id": "design-system-desktop",
+      "path": "design-system-desktop.png",
+      "sha256": "15a07568b53d6e3dc882961fbd9e9828eccca581d3618c89d92bcdf31ece2828",
+      "captured_at": "2026-12-01T10:33:03.599Z",
+      "state": "/design-system, état initial, desktop",
+      "viewport_css_px": {
+        "width": 1440,
+        "height": 1000
+      },
+      "device_scale_factor": 1,
+      "image_dimensions_px": {
+        "width": 1440,
+        "height": 3768
+      },
+      "inspection_method": "Inspection visuelle via view_image, complétée par tests lorsque mentionnés",
+      "observed_result": "Catalogue cohérent avec les composants réellement utilisés ; repère de section et ratios affichés depuis les tokens.",
+      "source_snapshot": "a983421730564c302a6b34bc7fa4e6bb00eefb0eeefcf002b501f05b2797c003"
+    },
+    {
+      "id": "design-system-mobile",
+      "path": "design-system-mobile.png",
+      "sha256": "e9ea63db7ebb6908a2600a87b8aa08cc23fa9cefe5b36eb5107d0dd237fd9582",
+      "captured_at": "2026-12-01T10:33:03.757Z",
+      "state": "/design-system, état initial, mobile",
+      "viewport_css_px": {
+        "width": 390,
+        "height": 900
+      },
+      "device_scale_factor": 1,
+      "image_dimensions_px": {
+        "width": 390,
+        "height": 5046
+      },
+      "inspection_method": "Inspection visuelle via view_image, complétée par tests lorsque mentionnés",
+      "observed_result": "Couleurs et exemples de composants s’empilent ; typographie, boutons et champs restent lisibles.",
+      "source_snapshot": "a983421730564c302a6b34bc7fa4e6bb00eefb0eeefcf002b501f05b2797c003"
+    },
+    {
+      "id": "contact-320",
+      "path": "contact-320.png",
+      "sha256": "ea91d2b581f07d07668d7145eed2ad976d65dae03b7c512c8e3c4d03ffc5d2ef",
+      "captured_at": "2026-12-01T10:33:03.860Z",
+      "state": "Formulaire à 320 px, libellé d’envoi sur plusieurs lignes",
+      "viewport_css_px": {
+        "width": 320,
+        "height": 900
+      },
+      "device_scale_factor": 1,
+      "image_dimensions_px": {
+        "width": 320,
+        "height": 1139
+      },
+      "inspection_method": "Inspection visuelle via view_image, complétée par tests lorsque mentionnés",
+      "observed_result": "Le bouton se répartit sur deux lignes ; champs, explications et lien de confidentialité restent dans la largeur.",
+      "source_snapshot": "a983421730564c302a6b34bc7fa4e6bb00eefb0eeefcf002b501f05b2797c003"
+    },
+    {
+      "id": "accueil-tablette",
+      "path": "accueil-tablette.png",
+      "sha256": "9387e7331afce953c59dc0ec78a7bdf65c0036142ed557e27fb7c3eca7d209ca",
+      "captured_at": "2026-12-01T10:33:04.111Z",
+      "state": "Accueil à 768 px",
+      "viewport_css_px": {
+        "width": 768,
+        "height": 1000
+      },
+      "device_scale_factor": 1,
+      "image_dimensions_px": {
+        "width": 768,
+        "height": 5470
+      },
+      "inspection_method": "Capture conservée en complément ; pas de revue individuelle de ce fichier dans la dernière série",
+      "observed_result": null,
+      "source_snapshot": "a983421730564c302a6b34bc7fa4e6bb00eefb0eeefcf002b501f05b2797c003"
+    },
+    {
+      "id": "contact-tablette",
+      "path": "contact-tablette.png",
+      "sha256": "f37e08e2add2906f4d341c24c09aa830f726922352ffebfbd3c072ac440a11d1",
+      "captured_at": "2026-12-01T10:33:04.182Z",
+      "state": "Formulaire à 768 px",
+      "viewport_css_px": {
+        "width": 768,
+        "height": 1000
+      },
+      "device_scale_factor": 1,
+      "image_dimensions_px": {
+        "width": 768,
+        "height": 882
+      },
+      "inspection_method": "Inspection visuelle via view_image, complétée par tests lorsque mentionnés",
+      "observed_result": "Champs en une colonne dans le formulaire à 768 px ; libellés lisibles et alignement régulier.",
+      "source_snapshot": "a983421730564c302a6b34bc7fa4e6bb00eefb0eeefcf002b501f05b2797c003"
+    },
+    {
+      "id": "concept-boutique",
+      "path": "concept-boutique.png",
+      "sha256": "915f07e9588d9b55239273cd35fe3f7d924ecb86c2d61baa383a27ecd40bf1f5",
+      "captured_at": "2026-12-01T10:33:04.563Z",
+      "state": "Accueil, onglet Boutique sélectionné",
+      "viewport_css_px": {
+        "width": 1440,
+        "height": 1000
+      },
+      "device_scale_factor": 1,
+      "image_dimensions_px": {
+        "width": 1328,
+        "height": 564
+      },
+      "inspection_method": "Inspection visuelle via view_image, complétée par tests lorsque mentionnés",
+      "observed_result": "Onglet Boutique sélectionné, focus visible ; photographie de céramique correctement cadrée et concept signalé fictif.",
+      "source_snapshot": "a983421730564c302a6b34bc7fa4e6bb00eefb0eeefcf002b501f05b2797c003"
+    },
+    {
+      "id": "faq-ouverte",
+      "path": "faq-ouverte.png",
+      "sha256": "c11a3d0392e1e2ba9109d5fbe94940c9adf4616f70b533efcd61bc9defdc46f9",
+      "captured_at": "2026-12-01T10:33:04.634Z",
+      "state": "FAQ avec une réponse ouverte",
+      "viewport_css_px": {
+        "width": 1440,
+        "height": 1000
+      },
+      "device_scale_factor": 1,
+      "image_dimensions_px": {
+        "width": 1328,
+        "height": 488
+      },
+      "inspection_method": "Inspection visuelle via view_image, complétée par tests lorsque mentionnés",
+      "observed_result": "Une réponse est ouverte, sans superposition ni rognage, avec un libellé et un état visibles.",
+      "source_snapshot": "a983421730564c302a6b34bc7fa4e6bb00eefb0eeefcf002b501f05b2797c003"
+    },
+    {
+      "id": "contact-erreurs",
+      "path": "contact-erreurs.png",
+      "sha256": "6a71526c54bf8cc0f0330dd4f226739b90bac900d832ecda25b4179d3575b3eb",
+      "captured_at": "2026-12-01T10:32:03.450Z",
+      "state": "contact-erreurs — parcours E2E, base de test isolée",
+      "viewport_css_px": {
+        "width": 1280,
+        "height": 720
+      },
+      "device_scale_factor": 1,
+      "image_dimensions_px": {
+        "width": 1280,
+        "height": 736
+      },
+      "inspection_method": "Inspection visuelle via view_image, complétée par tests lorsque mentionnés",
+      "observed_result": "Champs obligatoires signalés en erreur avec messages textuels. Le test vérifie aussi le focus sur le premier champ invalide.",
+      "source_snapshot": "a983421730564c302a6b34bc7fa4e6bb00eefb0eeefcf002b501f05b2797c003"
+    },
+    {
+      "id": "contact-confirme",
+      "path": "contact-confirme.png",
+      "sha256": "14a094e8fa3e95910fe72d758f5d6a7ca631b68b33ceac5566b7d08c135b00c2",
+      "captured_at": "2026-12-01T10:32:03.627Z",
+      "state": "contact-confirme — parcours E2E, base de test isolée",
+      "viewport_css_px": {
+        "width": 1280,
+        "height": 720
+      },
+      "device_scale_factor": 1,
+      "image_dimensions_px": {
+        "width": 1280,
+        "height": 771
+      },
+      "inspection_method": "Inspection visuelle via view_image, complétée par tests lorsque mentionnés",
+      "observed_result": "Confirmation d’enregistrement réelle et remise à zéro des champs après réponse serveur dans la base E2E isolée.",
+      "source_snapshot": "a983421730564c302a6b34bc7fa4e6bb00eefb0eeefcf002b501f05b2797c003"
+    },
+    {
+      "id": "menu-mobile",
+      "path": "menu-mobile.png",
+      "sha256": "99d7c05908c125d67177deae8029f1efaac4c22ca7c0c275b1635dc3f1a5bfce",
+      "captured_at": "2026-12-01T10:32:02.853Z",
+      "state": "menu-mobile — parcours E2E, base de test isolée",
+      "viewport_css_px": {
+        "width": 390,
+        "height": 1000
+      },
+      "device_scale_factor": 1,
+      "image_dimensions_px": {
+        "width": 390,
+        "height": 1000
+      },
+      "inspection_method": "Inspection visuelle via view_image, complétée par tests lorsque mentionnés",
+      "observed_result": "Panneau ouvert, navigation et bouton de contact lisibles ; Échap et retour du focus vérifiés par le test.",
+      "source_snapshot": "a983421730564c302a6b34bc7fa4e6bb00eefb0eeefcf002b501f05b2797c003"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "tests-e2e",
+      "path": "tests-navigateur.log",
+      "sha256": "dabe56ce16488098b5ce4b0e5d6898809e7fe0395ac9057ec6ffaf6825a5c057"
+    },
+    {
+      "id": "tests-serveur-et-compilation",
+      "path": "verification-application.log",
+      "sha256": "979c0d2ab2e84373caa12665b5f5b931b554825ea16801fde92a52b81ca19d90"
+    },
+    {
+      "id": "compilation-finale",
+      "path": "compilation-finale.log",
+      "sha256": "7efffe5b384d6d238adfd70253f4c9ef143010eec2f24daacce6d0a8b53c3c8a"
+    },
+    {
+      "id": "typescript",
+      "path": "verification-typescript.log",
+      "sha256": "6b3b7b2efea8a885834537da05276884d93a2058bc34e50c1cf26ec173a67c52"
+    },
+    {
+      "id": "lint",
+      "path": "verification-code.log",
+      "sha256": "e75eadda337e2794c0ed33cef1a7397ba85cf78952b397ecb0d37a575abe46dc"
+    }
+  ],
+  "checks": [
+    {
+      "id": "direction",
+      "scenario": "Comparer la composition réelle à l’image de direction et au brief",
+      "status": "passed",
+      "evidence_ids": [
+        "accueil-apercu",
+        "accueil-mobile",
+        "noel-desktop",
+        "noel-mobile"
+      ],
+      "observations": "Hiérarchie décentrée, palette claire, typographie existante, interfaces en grand format. Adaptations explicites : logo réel, absence de fausses métriques et de faux contrôles fonctionnels."
+    },
+    {
+      "id": "responsive",
+      "scenario": "Largeurs 1440, 768, 390 et 320 px",
+      "status": "passed",
+      "evidence_ids": [
+        "tests-e2e",
+        "accueil-mobile",
+        "noel-mobile",
+        "contact-320",
+        "contact-tablette"
+      ],
+      "observations": "Absence de débordement horizontal mesurée sur les deux pages. Revue des champs à la largeur corrigée et sur tablette."
+    },
+    {
+      "id": "interactions",
+      "scenario": "Onglets, menu mobile et FAQ",
+      "status": "passed",
+      "evidence_ids": [
+        "tests-e2e",
+        "concept-boutique",
+        "menu-mobile",
+        "faq-ouverte"
+      ],
+      "observations": "Home et flèches sur les onglets ; menu fermé par Échap avec retour du focus. FAQ exercée dans le navigateur compilé."
+    },
+    {
+      "id": "contact",
+      "scenario": "Erreurs, focus, confirmation et demandes Noël",
+      "status": "passed",
+      "evidence_ids": [
+        "tests-e2e",
+        "tests-serveur-et-compilation",
+        "contact-erreurs",
+        "contact-confirme"
+      ],
+      "observations": "Validation et persistance réelles dans des bases de test séparées. Demande Noël, montant et origine vérifiés. Destination contact corrigée depuis le catalogue."
+    },
+    {
+      "id": "contrastes-et-axe",
+      "scenario": "Contrastes des tokens et règles axe disponibles WCAG 2 A/AA, 2.1 A/AA et 2.2 AA",
+      "status": "passed",
+      "evidence_ids": [
+        "tests-e2e",
+        "tests-serveur-et-compilation",
+        "design-system-desktop"
+      ],
+      "observations": "Zéro violation axe détectée sur les quatre routes à 390 et 1440 px, avec les trois concepts de l’accueil. Les contrôles automatisés ne constituent pas une conformité complète."
+    },
+    {
+      "id": "code",
+      "scenario": "TypeScript, analyse statique, 14 tests serveur et compilation client/SSR",
+      "status": "passed",
+      "evidence_ids": [
+        "typescript",
+        "lint",
+        "tests-serveur-et-compilation",
+        "compilation-finale"
+      ],
+      "observations": "Contrôles exécutés avec succès. Six tests navigateur supplémentaires passent, soit 20 tests au total."
+    },
+    {
+      "id": "chargement",
+      "scenario": "Fontes, images et erreurs navigateur dans le rendu compilé",
+      "status": "passed",
+      "evidence_ids": [
+        "accueil-apercu",
+        "concept-boutique"
+      ],
+      "observations": "Aucune erreur console, pageerror ou réponse HTTP en échec relevée pendant la série finale. Captures après chargement des fontes et décodage des images."
+    },
+    {
+      "id": "audit-complet",
+      "scenario": "Audit complet WCAG 2.2 AA avec lecteurs d’écran et navigateurs multiples",
+      "status": "not_applicable",
+      "evidence_ids": [],
+      "reason": "Hors périmètre des vérifications ciblées de cette refonte ; reste à effectuer avant toute déclaration de conformité complète."
+    }
+  ],
+  "unresolved": [
+    "Validation esthétique finale par l’utilisateur attendue.",
+    "Audit complet WCAG 2.2 AA à réaliser séparément.",
+    "Envoi d’e-mails non configuré ; les demandes sont enregistrées en base. Aucun déploiement public effectué."
+  ],
+  "runtime": {
+    "render": "Version compilée locale, http://127.0.0.1:3337",
+    "preview": "Version de développement locale, http://127.0.0.1:3333",
+    "browser": "Chromium headless shell 148, Playwright",
+    "device_scale_factor": 1,
+    "reduced_motion": "reduce",
+    "browser_errors": []
+  },
+  "continuous_integration": {
+    "status": "passed",
+    "revision": "9b569cce29da227baf9f80b82ea948f2071b9eb3",
+    "url": "https://github.com/Brasero/valenorys/actions/runs/46627608391"
+  },
+  "original_source_snapshot": "8fd4bebff80bd0f80deff6d66eae9245351f5dc9c692a89d1956edea9b3f9eff",
+  "packaging_note": "Copie portable de la livraison : chemins relatifs et journaux nettoyés des chemins locaux et du nom de machine. Les empreintes des images et des sources sont conservées ; les empreintes des journaux sont recalculées."
+}

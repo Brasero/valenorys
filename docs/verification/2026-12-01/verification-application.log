@@ -1,0 +1,119 @@
+npm notice run valenorys@0.1.0 check
+npm notice run npm run typecheck && npm run lint && npm test && npm run build
+npm notice run valenorys@0.1.0 pretypecheck
+npm notice run npm run codegen
+npm notice run valenorys@0.1.0 codegen
+npm notice run node ace codegen
+[ info ] loading hooks...
+[ info ] generating indexes...
+[ info ] codegen: created 6 file(s)
+[ info ] tuyau: created api client registry (./.adonisjs/client/registry) (677 μs)
+[ success ] Codegen files generated
+npm notice run valenorys@0.1.0 typecheck
+npm notice run tsc --noEmit && tsc --noEmit --project inertia/tsconfig.json && tsc --noEmit --project tests/e2e/tsconfig.json
+npm notice run valenorys@0.1.0 lint
+npm notice run eslint .
+npm notice run valenorys@0.1.0 test
+npm notice run node ace test
+[ info ] loading hooks...
+[ info ] generating indexes...
+[ info ] codegen: created 6 file(s)
+[ info ] booting application to run tests...
+10:28:10 AM [vite] (client) Re-optimizing dependencies because vite config has changed
+❯ Executed 2 migrations (27 ms)
+
+unit / Fin de campagne (tests/unit/campaign.spec.ts)
+  ✔ accepte le dernier instant du 24 décembre à Paris (0.5ms)
+  ✔ ferme l’offre dès le 25 décembre à Paris (0.07ms)
+
+tests/unit/design_tokens.spec.ts
+  ✔ les couleurs réellement déclarées protègent la lecture des composants (3.27ms)
+
+functional / Demandes de contact (tests/functional/inquiries.spec.ts)
+  ✔ valide, normalise et conserve une demande (42.73ms)
+  ✔ refuse les champs invalides sans enregistrer de demande (15.05ms)
+{"level":40,"time":1796120890455,"pid":53584,"hostname":"local","request_id":"23ea10ca-ce0f-42df-b421-f750da1135be","x-request-id":"23ea10ca-ce0f-42df-b421-f750da1135be","msg":"Invalid or expired CSRF token"}
+  ✔ protège les écritures par CSRF (7.87ms)
+  ✔ refuse le champ piège sans enregistrer de demande (3.14ms)
+  ✔ limite les envois rapprochés et fournit un délai de reprise (15.78ms)
+  ✔ redirige les formulaires vers leur page avec confirmation (5.23ms)
+  ✔ ne propose aucun accès public aux demandes enregistrées (10.48ms)
+
+functional / Pages publiques (tests/functional/pages.spec.ts)
+  ✔ rend / avec son contrat Inertia (2.84ms)
+  ✔ rend /noel avec son contrat Inertia (2.04ms)
+  ✔ rend /design-system avec son contrat Inertia (1.55ms)
+  ✔ rend /confidentialite avec son contrat Inertia (1.53ms)
+❯ Reverted 2 migrations (3.13 ms)
+
+ PASSED
+
+Tests  14 passed (14)
+ Time  127ms
+npm notice run valenorys@0.1.0 build
+npm notice run node ace build
+[ info ] loading hooks...
+[ info ] generating indexes...
+[ info ] codegen: created 6 file(s)
+[ info ] cleaning up output directory (build)
+[ info ] building assets with vite
+vite v8.4.0 building client environment for production...
+transforming...
+
+/fonts/inter-600.ttf referenced in /fonts/inter-600.ttf didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/fonts/inter-700.ttf referenced in /fonts/inter-700.ttf didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/fonts/manrope-400.ttf referenced in /fonts/manrope-400.ttf didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/fonts/manrope-500.ttf referenced in /fonts/manrope-500.ttf didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/fonts/manrope-600.ttf referenced in /fonts/manrope-600.ttf didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/fonts/manrope-700.ttf referenced in /fonts/manrope-700.ttf didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/fonts/manrope-800.ttf referenced in /fonts/manrope-800.ttf didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/fonts/inter-400.ttf referenced in /fonts/inter-400.ttf didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/fonts/inter-500.ttf referenced in /fonts/inter-500.ttf didn't resolve at build time, it will remain unchanged to be resolved at runtime
+✓ 2902 modules transformed.
+rendering chunks...
+computing gzip size...
+public/assets/.vite/manifest.json          2.62 kB │ gzip:   0.50 kB
+public/assets/app-B1xb-YV3.css            82.78 kB │ gzip:  15.10 kB
+public/assets/server_error-BvwOG8L8.js     0.51 kB │ gzip:   0.33 kB
+public/assets/not_found-ibd7rBZ4.js        0.54 kB │ gzip:   0.34 kB
+public/assets/privacy-C1tL1x_a.js          1.30 kB │ gzip:   0.64 kB
+public/assets/home-BBMxeiId.js             2.38 kB │ gzip:   0.97 kB
+public/assets/christmas-DmUSmUqA.js        4.15 kB │ gzip:   1.51 kB
+public/assets/design_system-BKTI9Q7r.js   10.54 kB │ gzip:   3.73 kB
+public/assets/sections-rKKpXQxg.js        14.27 kB │ gzip:   4.62 kB
+public/assets/accordion-Cn6yqKdF.js       25.12 kB │ gzip:   8.00 kB
+public/assets/marketing-frXlqrvj.js       89.66 kB │ gzip:  28.88 kB
+public/assets/app-m8Ed-T7Y.js            386.55 kB │ gzip: 120.98 kB
+
+✓ built in 273ms
+vite v8.4.0 building ssr environment for production...
+transforming...
+✓ 32 modules transformed.
+rendering chunks...
+computing gzip size...
+public/assets/server/.vite/manifest.json   0.12 kB │ gzip:  0.10 kB
+public/assets/server/ssr.js               78.56 kB │ gzip: 17.29 kB
+
+✓ built in 12ms
+[ info ] compiling typescript source (tsc)
+[ info ] created ace file (build/ace.js)
+[ info ] copying meta files to the output directory
+[ success ] build completed
+
+╭────────────────────────────────────────────────────────────────────────╮
+│    Run the following commands to start the server in production        │
+│────────────────────────────────────────────────────────────────────────│
+│                                                                        │
+│    ❯ cd build                                                          │
+│    ❯ npm ci --omit="dev"                                               │
+│    ❯ node bin/server.js                                                │
+│                                                                        │
+╰────────────────────────────────────────────────────────────────────────╯
